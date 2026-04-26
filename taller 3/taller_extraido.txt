@@ -1,0 +1,65 @@
+ 
+ 
+ 
+Taller de Laboratorio: Procesos, Subprocesos e Hilos  
+Objetivo 
+Analizar y comprender el funcionamiento de los procesos, subprocesos e hilos en un 
+sistema operativo, mediante ejemplos reales, representación gráfica y 
+experimentación con herramientas del sistema. 
+Parte 1: Análisis de un programa (Excel)  
+Instrucciones 
+1. Selecciona el programa Excel como caso de estudio. 
+2. Describe el proceso principal asociado a Excel. 
+3. Propón un ejemplo de: 
+• Un subproceso que pueda generarse durante el uso de Excel. 
+• Tres hilos que puedan ejecutarse dentro del proceso principal. 
+4. Explica la relación entre el proceso, el subproceso y los hilos identificados. 
+ 
+Parte 2: Representación gráfica 
+Instrucciones 
+1. Diseña un diagrama que represente: 
+• El proceso principal (Excel) 
+• Los hilos asociados 
+• El subproceso propuesto 
+• Los posibles hilos dentro del subproceso 
+2. El diagrama debe mostrar claramente la jerarquía y relación entre los 
+elementos. 
+3. Utiliza cualquier herramienta digital o realízalo a mano de forma organizada. 
+ 
+Parte 3: Exploración en el sistema operativo 
+Instrucciones 
+1. Ejecuta la herramienta Process Explorer en tu sistema. 
+2. Selecciona un programa de tu elección que esté en ejecución. 
+ 
+ 
+
+ 
+ 
+ 
+3. Identifica: 
+• El proceso principal 
+• Procesos relacionados o hijos (si existen) 
+• La cantidad de hilos asociados al proceso 
+4. Analiza la información observada. 
+5. Realiza una captura de pantalla donde se evidencie: 
+• El proceso seleccionado 
+• Los hilos o detalles del proceso 
+6. Incluye la captura en el informe con una breve explicación de lo observado. 
+Parte 4: Implementación en Python (Hilos) 
+Instrucciones 
+1. Investiga el módulo threading en Python.  
+2. A partir de la investigación, desarrolla un algoritmo que permita:  
+• Crear múltiples hilos  
+• Ejecutar tareas de manera concurrente  
+3. El programa debe evidenciar la ejecución de al menos dos hilos.  
+4. Incluye el código fuente en el informe.  
+5. Explica brevemente el funcionamiento del algoritmo, destacando:  
+• Cómo se crean los hilos  
+• Qué tarea ejecuta cada hilo  
+• Qué sucede durante la ejecución concurrente  
+Entregables 
+• Documento con: 
+• Desarrollo de la Parte 1 
+• Diagrama de la Parte 2 
+• Captura y análisis de la Parte 3 
+• Código y explicación de la Parte 4 
